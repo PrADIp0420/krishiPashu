@@ -1,30 +1,28 @@
 <p align="center">
   <img src="./src/assets/logo.png" alt="KrishiPashu logo" title="KrishiPashu" width="140" />
 </p>
-
 <h1 align="center">KrishiPashu</h1>
 <h3 align="center">Smart Livestock Management System</h3>
-
 <p align="center">
   <b>Behavioral Health Prediction Algorithm (BHPA) v2.0</b><br/>
   Sanjivani College of Engineering, Kopargaon · Academic Year 2024–25<br/>
   <i>Healthy Animals · Prosperous Farmers</i>
 </p>
-
 <p align="center">
   <img src="https://img.shields.io/badge/React-18-blue?logo=react" />
   <img src="https://img.shields.io/badge/Status-Academic%20Project-orange" />
   <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-red" />
 </p>
+<p align="center">
+  🎥 <a href="https://drive.google.com/file/d/1QtMfNVPW5H_rOKYk2VgMW3QlzJEKFmKm/view?usp=sharing"><b>Watch Demo Video</b></a>
+</p>
 
 ---
 
 ## Description
-
 KrishiPashu is a smart livestock management system that uses a **Behavioral Health Prediction Algorithm (BHPA)** to monitor animal health from daily feed and milk data. It flags deviations before they become serious problems — helping farmers keep animals healthy and operations profitable.
 
 ## Features
-
 - **Auto BHPA Analysis** — Enter Feed + Milk daily. Activity is computed automatically. Health alerts fire instantly.
 - **Real-time Health Alerts** — Score-based alerts showing the primary trigger (Feed / Milk / Activity deviation).
 - **Health Reports** — Downloadable `.txt` report per animal with 14-day history and BHPA notes.
@@ -33,8 +31,10 @@ KrishiPashu is a smart livestock management system that uses a **Behavioral Heal
 - **Government Schemes** — 6 real schemes with apply links (Rashtriya Gokul Mission, NABARD, etc.).
 - **Dark Theme UI** — Clean typography, animated sparklines, glowing alert cards.
 
-## Project Structure
+## Demo Video
+Watch a walkthrough of KrishiPashu here: [https://drive.google.com/file/d/1QtMfNVPW5H_rOKYk2VgMW3QlzJEKFmKm/view?usp=sharing](https://drive.google.com/file/d/1QtMfNVPW5H_rOKYk2VgMW3QlzJEKFmKm/view?usp=sharing)
 
+## Project Structure
 ```
 krishipashu/
 ├── public/
@@ -63,17 +63,14 @@ krishipashu/
 ```
 
 ## Quick Start
-
 ```bash
 cd krishipashu
 npm install
 npm start
 ```
-
 Open `http://localhost:3000` in your browser.
 
 ## BHPA Algorithm
-
 The health score for an animal on a given day is:
 
 $$
@@ -95,7 +92,6 @@ $$
 See [`src/utils/bhpa.js`](./src/utils/bhpa.js) for the full implementation.
 
 ## Authors
-
 | Name |
 |------|
 | Khalekar Pooja Vikas |
@@ -109,5 +105,4 @@ See [`src/utils/bhpa.js`](./src/utils/bhpa.js) for the full implementation.
 **Sanjivani College of Engineering, Kopargaon, Maharashtra — 423603**
 
 ## Copyright
-
 © 2024–25 the authors listed above. Filed under the Copyright Act, 1957 (India). All Rights Reserved.
