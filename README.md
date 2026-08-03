@@ -1,19 +1,41 @@
-<p align="center"> <img src="./src/assets/logo.png" alt="KrishiPashu logo" title="KrishiPashu" width="140" /> </p> <h1 align="center">KrishiPashu — Smart Livestock Management System</h1> <p align="center"> <b>Behavioral Health Prediction Algorithm (BHPA) v2.0</b><br> Sanjivani College of Engineering, Kopargaon · Academic Year 2024–25<br> <i>Healthy Animals · Prosperous Farmers</i> </p>
-Description
+<p align="center">
+  <img src="./src/assets/logo.png" alt="KrishiPashu logo" title="KrishiPashu" width="140" />
+</p>
 
-KrishiPashu is a smart livestock management system that uses a Behavioral Health Prediction Algorithm (BHPA) to monitor animal health from daily feed and milk data, flagging deviations before they become serious problems — helping farmers keep animals healthy and operations profitable.
+<h1 align="center">KrishiPashu</h1>
+<h3 align="center">Smart Livestock Management System</h3>
 
-Features
--Auto BHPA Analysis — Enter Feed + Milk daily. Activity is computed automatically. Health  alerts fire instantly.
--Real-time Health Alerts — Score-based alerts showing the primary trigger (Feed / Milk / Activity deviation)
--Health Reports — Downloadable .txt report per animal with 14-day history and BHPA notes
--Animal Management — Add, view, and delete animal profiles
--Daily Log — Manual feed & milk entry with notes, saved locally
--Government Schemes — 6 real schemes with apply links (Rashtriya Gokul Mission, NABARD, etc.)
--Dark Theme UI — Clean typography, animated sparklines, glowing alert cards 
+<p align="center">
+  <b>Behavioral Health Prediction Algorithm (BHPA) v2.0</b><br/>
+  Sanjivani College of Engineering, Kopargaon · Academic Year 2024–25<br/>
+  <i>Healthy Animals · Prosperous Farmers</i>
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/React-18-blue?logo=react" />
+  <img src="https://img.shields.io/badge/Status-Academic%20Project-orange" />
+  <img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-red" />
+</p>
 
-Project Structure
+---
+
+## Description
+
+KrishiPashu is a smart livestock management system that uses a **Behavioral Health Prediction Algorithm (BHPA)** to monitor animal health from daily feed and milk data. It flags deviations before they become serious problems — helping farmers keep animals healthy and operations profitable.
+
+## Features
+
+- **Auto BHPA Analysis** — Enter Feed + Milk daily. Activity is computed automatically. Health alerts fire instantly.
+- **Real-time Health Alerts** — Score-based alerts showing the primary trigger (Feed / Milk / Activity deviation).
+- **Health Reports** — Downloadable `.txt` report per animal with 14-day history and BHPA notes.
+- **Animal Management** — Add, view, and delete animal profiles.
+- **Daily Log** — Manual feed & milk entry with notes, saved locally.
+- **Government Schemes** — 6 real schemes with apply links (Rashtriya Gokul Mission, NABARD, etc.).
+- **Dark Theme UI** — Clean typography, animated sparklines, glowing alert cards.
+
+## Project Structure
+
+```
 krishipashu/
 ├── public/
 │   └── index.html
@@ -38,23 +60,54 @@ krishipashu/
 │       ├── report.js
 │       └── theme.js
 └── package.json
+```
 
+## Quick Start
 
-Quick Start
-bash
+```bash
 cd krishipashu
 npm install
 npm start
+```
 
-Open http://localhost:3000 in your browser.
+Open `http://localhost:3000` in your browser.
 
-BHPA Algorithm
-Sᵢ = w₁·|fᵢ−f̄|/(σf+ε) + w₂·|mᵢ−m̄|/(σm+ε) + w₃·|aᵢ−ā|/(σa+ε)
-Alert if Sᵢ ≥ θ (default θ = 1.5)
-Weights adapt per-animal: wₖ(t+1) = wₖ(t) + η·∇ₖ·E(t)
+## BHPA Algorithm
 
-See src/utils/bhpa.js for the full implementation.
+The health score for an animal on a given day is:
 
-Copyright
+$$
+S_i = w_1 \cdot \frac{|f_i - \bar{f}|}{\sigma_f + \epsilon} + w_2 \cdot \frac{|m_i - \bar{m}|}{\sigma_m + \epsilon} + w_3 \cdot \frac{|a_i - \bar{a}|}{\sigma_a + \epsilon}
+$$
 
-© 2024–25 Khalekar Pooja Vikas, Pagare Pradip Sunil, Purohit Pruthvikumar Khetaram, Rohokale Vaibhav Ramchandra, Shaikh Parvej Yusuf, Shelke Nitin Laxman, Sangule Umesh Balasaheb Sanjivani College of Engineering, Kopargaon, Maharashtra — 423603 Filed under Copyright Act, 1957 (India) · All Rights Reserved.
+An alert fires when:
+
+$$
+S_i \geq \theta \quad (\theta = 1.5 \text{ by default})
+$$
+
+Weights adapt per-animal over time:
+
+$$
+w_k(t+1) = w_k(t) + \eta \cdot \nabla_k \cdot E(t)
+$$
+
+See [`src/utils/bhpa.js`](./src/utils/bhpa.js) for the full implementation.
+
+## Authors
+
+| Name |
+|------|
+| Khalekar Pooja Vikas |
+| Pagare Pradip Sunil |
+| Purohit Pruthvikumar Khetaram |
+| Rohokale Vaibhav Ramchandra |
+| Shaikh Parvej Yusuf |
+| Shelke Nitin Laxman |
+| Sangule Umesh Balasaheb |
+
+**Sanjivani College of Engineering, Kopargaon, Maharashtra — 423603**
+
+## Copyright
+
+© 2024–25 the authors listed above. Filed under the Copyright Act, 1957 (India). All Rights Reserved.
